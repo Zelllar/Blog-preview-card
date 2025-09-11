@@ -6,9 +6,15 @@
     padding: 0;
 }
 
+:root {
+  --yellow: rgb(244, 208, 78);
+  --black: rgb(17, 17, 17);
+  --gray: rgb(107, 107, 107);
+}
+
 body {
     font-family: 'Figtree', sans-serif;
-    background-color: rgb(244, 208, 78);
+    background-color: var(--yellow);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -28,12 +34,11 @@ body {
     border-radius: 20px;
     display: flex;
     flex-direction: column;
-    text-align: center;
     width: 100%;
     height: auto;
     padding: 1.5rem;
     gap: 1.5rem;
-    border: 1px solid rgb(17, 17, 17);
+    border: 1px solid var(--black);
     box-shadow: 8px 8px #000;
 }
 
@@ -47,11 +52,11 @@ body {
 }
 
 .tag {
-    background-color: rgb(244, 208, 78);
+    background-color: var(--yellow);
     font-size: 0.875rem;
     line-height: 150%;
     font-weight: 800;
-    color: rgb(17, 17, 17);
+    color: var(--black);
     border-radius: 4px;
     padding: 0.25rem 0.75rem 0.25rem 0.75rem;
     width: fit-content;
@@ -76,17 +81,16 @@ body {
     transition: 200ms;
 }
 
-.cardtext h1:hover,
-.cardtext h1:active {
-    color: rgb(244, 208, 78);
+.card:hover h1,
+.card:active h1 {
+    color: var(--yellow);
 }
 
 .cardtext p {
     font-size: 1rem;
     line-height: 150%;
     font-weight: 500;
-    line-height: 150%;
-    color: rgb(107, 107, 107);
+    color: var(--gray);
     width: 100%;
     height: auto;
 
@@ -116,4 +120,5 @@ body {
     width: 100%;
     height: 200px;
     object-fit: cover;
+    border-radius: 0.625rem;
 }
